@@ -17,8 +17,9 @@
 
 | Project | Description | Stack | Demo |
 | :--- | :--- | :--- | :---: |
+| [**BlastLens**](https://github.com/Rishabhraj06/BlastLens) | Zero-LLM cross-stack blast radius analyzer catching broken Python AST callers, `.env` drift, and API route mismatches. | `Python` `AST` `CLI` `HTML` | [🎬 View](https://github.com/Rishabhraj06/BlastLens#readme) |
 | [**NexusRAG**](https://github.com/Rishabhraj06/NexusRAG) | Enterprise Hybrid RAG (Dense Vectors + Okapi BM25) with Reciprocal Rank Fusion & CRAG self-correction. | `FastAPI` `Streamlit` `BM25` `FAISS` | [🎬 View](https://github.com/Rishabhraj06/NexusRAG#readme) |
-| [**GitSentinel**](https://github.com/Rishabhraj06/GitSentinel) | Pre-commit security scanner, entropy secret detector, repo hygiene doctor & semantic commit generator. | `Python` `CLI` `Security` `Git` | [🎬 View](https://github.com/Rishabhraj06/GitSentinel#readme) |
+| [**GitSentinel**](https://github.com/Rishabhraj06/GitSentinel) | Pre-commit staged secret & Shannon entropy scanner, repo hygiene doctor & semantic commit generator. | `Python` `CLI` `Security` `Git` | [🎬 View](https://github.com/Rishabhraj06/GitSentinel#readme) |
 | [**ResumeSniper**](https://github.com/Rishabhraj06/ResumeSniper) | ATS gap analyzer, keyword matcher, Google XYZ bullet tailorer & recruiter outreach copilot. | `Streamlit` `PyPDF` `ATS` `Python` | [🎬 View](https://github.com/Rishabhraj06/ResumeSniper#readme) |
 | [**StudyGhost**](https://github.com/Rishabhraj06/StudyGhost) | Condenses 80-page lecture slides into 1-page high-yield cram sheets, Cloze MCQs & Anki flashcard decks. | `Python` `Streamlit` `Anki` `PyPDF` | [🎬 View](https://github.com/Rishabhraj06/StudyGhost#readme) |
 | [**AutoShip**](https://github.com/Rishabhraj06/AutoShip) | 1-click AST CLI tool that turns any Python script into a production FastAPI REST backend, Streamlit UI & Docker container. | `FastAPI` `Docker` `Streamlit` `AST` | [🎬 View](https://github.com/Rishabhraj06/AutoShip#readme) |
